@@ -361,3 +361,11 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Cấu hình máy cá nhân và dữ liệu cục bộ
+DatabaseConfig.xml
+Database/LegacyScripts/
+Database.zip
+Backup/
+UpgradeLog.htm
+*.mdf
+*.ldf

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DatabaseConfig>
+  <UseCustomConfig>true</UseCustomConfig>
+  <Server>.\SQLEXPRESS</Server>
+  <Database>QLKhachSan</Database>
+  <IntegratedSecurity>true</IntegratedSecurity>
+  <TrustServerCertificate>true</TrustServerCertificate>
+</DatabaseConfig>
