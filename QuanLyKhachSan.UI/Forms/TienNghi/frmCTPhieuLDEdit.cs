@@ -1,4 +1,4 @@
-﻿using QuanLyKhachSan.BLL.Services;
+using QuanLyKhachSan.BLL.Services;
 using QuanLyKhachSan.DAL.Entities;
 using QuanLyKhachSan.DAL.Models;
 using QuanLyKhachSan.UI.Helpers;
@@ -13,6 +13,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmCTPhieuLDEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);
         }

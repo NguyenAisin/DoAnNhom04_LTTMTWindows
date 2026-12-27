@@ -41,6 +41,15 @@ namespace QuanLyKhachSan.UI.Forms
             }
             tabTongQuan.SizeChanged += (_, _) => FitDashboard();
             FitDashboard();
+            BackColor = tabTongQuan.BackColor = tabBieuDoQR.BackColor = UiTheme.PageBg;
+            pnlTopActions.BackColor = System.Drawing.Color.FromArgb(246, 250, 252);
+            UiTheme.Divider(pnlTopActions, accent: true);
+            lblSummaryTitle.ForeColor = UiTheme.SidebarBg;
+            foreach (var group in new[] { grpPhongDangO, grpGiaoDich, grpChart, grpQr })
+            {
+                group.ForeColor = UiTheme.SidebarBg;
+                group.Font = UiTheme.FontSection;
+            }
             lblSummaryTitle.Text = "Hoạt động khách sạn";
             grpPhongDangO.Text = "Khách đang ở";
             grpGiaoDich.Text = "Giao dịch gần đây";
@@ -51,6 +60,7 @@ namespace QuanLyKhachSan.UI.Forms
             foreach (Panel card in new[] {cardTongPhong,cardDangO,cardPhongTrong,cardKhachHang,cardHoaDon,cardDoanhThu})
             {
                 tlpKpi.ColumnStyles[i++].Width = card == cardDoanhThu ? 25 : 15;
+                if (card != cardDoanhThu) UiTheme.Frame(card);
                 card.BackColor = card == cardDoanhThu ? UiTheme.SidebarBg : System.Drawing.Color.White;
                 foreach (Label label in card.Controls.OfType<Label>())
                     label.ForeColor = card == cardDoanhThu ? System.Drawing.Color.White :

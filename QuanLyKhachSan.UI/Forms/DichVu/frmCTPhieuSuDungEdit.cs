@@ -17,6 +17,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmCTPhieuSuDungEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);
         }

@@ -15,6 +15,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmPhieuThuDVEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             txtMaPhieuThu.ReadOnly = true;
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);

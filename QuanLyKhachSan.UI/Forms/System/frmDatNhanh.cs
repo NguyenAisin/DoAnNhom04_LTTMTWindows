@@ -18,6 +18,7 @@ public partial class frmDatNhanh : Form
     {
         InitializeComponent();
         BackColor = Color.White;
+        UiTheme.Divider(heading);
         heading.Font = UiTheme.FontTitle;
         estimate.ForeColor = UiTheme.Primary;
         estimate.Font = UiTheme.FontButton;

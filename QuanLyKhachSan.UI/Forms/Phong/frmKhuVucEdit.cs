@@ -14,6 +14,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmKhuVucEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             txtMaKV.ReadOnly = true;
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);

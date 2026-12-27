@@ -19,6 +19,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmHoaDonEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             txtMaHD.ReadOnly = true;
             numDonGia.Enabled = numThanhTien.Enabled = btnLuu.Enabled = false;
             btnLuu.Text = "Thanh toán";

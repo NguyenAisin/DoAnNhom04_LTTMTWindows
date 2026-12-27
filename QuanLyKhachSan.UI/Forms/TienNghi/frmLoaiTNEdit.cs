@@ -14,6 +14,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmLoaiTNEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             txtMaLoai.ReadOnly = true;
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);

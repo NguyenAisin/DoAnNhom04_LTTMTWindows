@@ -16,6 +16,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmKhachHangEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             txtMaKH.ReadOnly = true;
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);

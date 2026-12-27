@@ -15,6 +15,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmPhieuLapDatEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             txtMaPLD.ReadOnly = true;
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);

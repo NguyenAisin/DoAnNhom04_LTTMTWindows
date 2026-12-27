@@ -12,6 +12,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmCauHinhKetNoi()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             UiTheme.StyleInfoButton(btnKiemTra);
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);

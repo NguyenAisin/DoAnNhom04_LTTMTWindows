@@ -14,6 +14,7 @@ namespace QuanLyKhachSan.UI.Forms
         public frmPhongEdit()
         {
             InitializeComponent();
+            UiTheme.StyleEditor(this);
             txtMaPhong.ReadOnly = true;
             UiTheme.StylePrimaryButton(btnLuu);
             UiTheme.StyleSecondaryButton(btnHuy);

@@ -19,6 +19,7 @@ public partial class frmSoDoPhong : Form
         UiTheme.StyleInfoButton(reload);
         summary.Font = UiTheme.FontSection;
         summary.ForeColor = UiTheme.TextDark;
+        UiTheme.Divider(summary);
         search.PlaceholderText = "Tìm phòng, khách, SĐT";
         state.Items.AddRange(new[] { "Tất cả trạng thái", "Trống", "Đã đặt trước", "Chờ nhận", "Đang lưu trú", "Đến hạn trả", "Quá hạn trả" });
         state.SelectedIndex = 0;
@@ -98,7 +99,15 @@ public partial class frmSoDoPhong : Form
             "Đến hạn trả" => Color.DarkSlateBlue, _ => Color.FromArgb(38, 89, 155)
         };
         var card = new Panel { BackColor = Color.White, Size = new Size(D(216), D(166)), Margin = new Padding(D(6)) };
-        card.Controls.Add(new Panel { Dock = DockStyle.Top, Height = D(3), BackColor = color });
+        card.Paint += (_, e) =>
+        {
+            int width = D(2);
+            const ButtonBorderStyle style = ButtonBorderStyle.Solid;
+            ControlPaint.DrawBorder(e.Graphics, card.ClientRectangle,
+                color, width, style, color, width, style,
+                color, width, style, color, width, style);
+        };
+        card.Resize += (_, _) => card.Invalidate();
         void Row(string text, int y, Font font, Color fg)
         {
             var label = new Label { AutoEllipsis = true, Text = text, Font = font, ForeColor = fg,

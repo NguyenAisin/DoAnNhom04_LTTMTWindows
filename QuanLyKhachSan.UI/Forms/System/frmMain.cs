@@ -52,6 +52,9 @@ namespace QuanLyKhachSan.UI.Forms
             var rooms = new ToolStripButton("Sơ đồ phòng", null, (_, _) => OpenScreen("ROOMS"));
             toolStrip1.Items.Insert(1, rooms);
             mnuDanhMuc.DropDownItems.Insert(1, new ToolStripMenuItem("Sơ đồ phòng", null, (_, _) => OpenScreen("ROOMS")) { ShortcutKeys = Keys.Control | Keys.R });
+            UiTheme.StyleNavigation(menuStrip1, toolStrip1, statusStrip1, pnlHeader);
+            pnlContent.BackColor = UiTheme.PageBg;
+            lblScreenTitle.Font = UiTheme.FontTitle;
             BuildSidebarButtons();
             WireMenuAndToolbarEvents();
         }
@@ -72,6 +75,8 @@ namespace QuanLyKhachSan.UI.Forms
                     BackColor = Color.Transparent,
                     TextAlign = ContentAlignment.MiddleLeft
                 };
+                lblGroup.ForeColor = Color.FromArgb(180, 203, 215);
+                if (y > 6) UiTheme.Divider(lblGroup, top: true);
                 pnlNavScroll.Controls.Add(lblGroup);
                 y += 28;
 
